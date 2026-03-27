@@ -1,6 +1,6 @@
 {
   "$schema": "vscode://schemas/color-theme",
-  "name": "My Dark Theme",
+  "name": "Cosmic Nudge Theme",
   "type": "dark",
   "colors": {
     "activityBar.activeBorder": "#0078D4",

@@ -1,6 +1,6 @@
 {
-  "name": "my-dark-theme",
-  "displayName": "My Dark Theme",
+  "name": "cosmic-nudge-theme",
+  "displayName": "Cosmic Nudge Theme",
   "description": "A custom VS Code dark theme based on Dark Modern",
   "version": "0.0.1",
   "publisher": "ms",
@@ -13,9 +13,9 @@
   "contributes": {
     "themes": [
       {
-        "label": "My Dark Theme",
+        "label": "Cosmic Nudge Theme",
         "uiTheme": "vs-dark",
-        "path": "./themes/my-dark-theme-color-theme.json"
+        "path": "./themes/cosmic-nudge-theme-color-theme.json"
       }
     ]
   }
