@@ -3,13 +3,23 @@
   "displayName": "Cosmic Nudge Theme",
   "description": "A custom VS Code dark theme based on Dark Modern",
   "version": "0.0.1",
-  "publisher": "ms",
+  "publisher": "m4tt1mus",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/m4tt1mus/vscode-themes"
+  },
   "engines": {
     "vscode": "^1.75.0"
+  },
+  "scripts": {
+    "package": "npx @vscode/vsce package --out cosmic-nudge-theme.vsix"
   },
   "categories": [
     "Themes"
   ],
+  "devDependencies": {
+    "@vscode/vsce": "^3.7.1"
+  },
   "contributes": {
     "themes": [
       {
